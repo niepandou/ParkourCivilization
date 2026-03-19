@@ -19,6 +19,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private PhysicsMaterial2D skyMaterial;
     private void Awake()
     {
+        Application.targetFrameRate = 180;
         if (Instance == null)
         {
             Instance = this;
